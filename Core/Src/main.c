@@ -95,7 +95,7 @@ int main(void)
   while (1)
   {
     HAL_GPIO_TogglePin(LED3_GPIO_Port, LED3_Pin);
-    HAL_Delay(100);
+    HAL_Delay(2000);
      HAL_GPIO_TogglePin(LED2_GPIO_Port, LED2_Pin);
     /* USER CODE END WHILE */
 
